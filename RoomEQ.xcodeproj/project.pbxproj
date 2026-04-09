@@ -1,0 +1,614 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001438BF0AA3031245D9C6D5 /* Room.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9781502E7B9898710DFAA7F4 /* Room.swift */; };
+		03CE7917E13BDF4A465E2DAB /* RoomDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B79D4AEF1708FF237C8847BC /* RoomDetailView.swift */; };
+		03FF2C693E8BB69CB14DE4D0 /* MeasureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BCD8CC3F9A98E81EF018A0 /* MeasureView.swift */; };
+		2325F3B3DF84619276DE3740 /* SweepGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82ADE01CA0EC88D0E734BAF4 /* SweepGenerator.swift */; };
+		2331A287EF55850BBF53183F /* RoomRecorderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45EBEADFCC839498D61763F1 /* RoomRecorderTests.swift */; };
+		246820C74F20D906C190FE73 /* TreatmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFD6B91E5BEF2899E6CDBAF6 /* TreatmentView.swift */; };
+		286E896A6A492188586F65B7 /* RoomEQApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F1AB63A5EDB85A77CF1BA0B /* RoomEQApp.swift */; };
+		2D05E7BDF95F4B594F4058EA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA1EECE14880B466B4E2EE31 /* ContentView.swift */; };
+		30ACB9CE8FD696C7D4E7067A /* MeasurementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FAC285F36BF4DA80F3C9F2 /* MeasurementTests.swift */; };
+		363BB537DE002C40BEE1A999 /* PDFReportGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8CD2254A44A8B84DF11F6E7 /* PDFReportGeneratorTests.swift */; };
+		3B87C839473A9DE8DE010E0F /* RoomRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4D951C7E12B896F9A30B2A /* RoomRecorder.swift */; };
+		3BB4A040A82EE5976189D633 /* AddRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94367ED35A8B24A207A225E5 /* AddRoomView.swift */; };
+		403688337EB635A178D83855 /* FrequencyResponseChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB235EC64988B2907946A274 /* FrequencyResponseChart.swift */; };
+		447E44B85D25951F86BA309A /* treatments.json in Resources */ = {isa = PBXBuildFile; fileRef = BFA7066F67D3D278B6BA9D9B /* treatments.json */; };
+		4F7307FADE3A59B62DEFFEBA /* RT60CalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F37580DE4861E1065CE03B7 /* RT60CalculatorTests.swift */; };
+		559D35F3E7EDBB2A10DCC7E7 /* DiagnosisEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87ADC0BEC29393A25C3F2956 /* DiagnosisEngineTests.swift */; };
+		74E7A51A69D60D1016858B80 /* FFTAnalyzerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0DE56F09F1683B9F2748986 /* FFTAnalyzerTests.swift */; };
+		82BF64D6C24A184454256F0A /* Measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E516E07EDDF4FAAADCFDA5 /* Measurement.swift */; };
+		8C1E4FF5AFBAA7D8AB11A585 /* RoomTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7DC06C64C4052D566C52DF /* RoomTests.swift */; };
+		8FB8B84D5BA26E7813C91A8A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 75F246841727C46AB3020796 /* Assets.xcassets */; };
+		A890142D38233F4CD602EF3E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44A9D0F038DA5A36554D87A /* Theme.swift */; };
+		AFC8285706DFC25F6FBDC5FF /* PDFReportGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C05D65BB1E6D45DB8E659D60 /* PDFReportGenerator.swift */; };
+		B0E35CA5EFD0708E2CD5B790 /* FFTAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51C89A025899A1E3E484E0C /* FFTAnalyzer.swift */; };
+		C7CBC083553B655608F9A73D /* RT60BarChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6099DB4E2A96E0B4247B1A0B /* RT60BarChart.swift */; };
+		C8F0682F20C19F898F849F7B /* SweepGeneratorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF5E4B690B906BB30679D66 /* SweepGeneratorTests.swift */; };
+		CC4185318E9DDF7F3B24CB27 /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA1A389257C25F00C86D9DA6 /* ResultsView.swift */; };
+		DF82D097D139615FCD8A2828 /* GradeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA6607F84AD3B0E708839108 /* GradeView.swift */; };
+		DFC0BB893D0E2AB366CC069E /* RoomCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2890E23DEE95E360DE4025E2 /* RoomCard.swift */; };
+		EB3C84481A5767D4AF6E8EB0 /* RT60Calculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 542E633955F44A6EA92B0105 /* RT60Calculator.swift */; };
+		F042F2D1DD301303CD6AD56B /* TreatmentDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B83AB54E36F55746959C3B4E /* TreatmentDatabase.swift */; };
+		F73AE882E21FB04EB14E78F3 /* ComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 246FE478978468B2C747965B /* ComparisonView.swift */; };
+		FE1B4DD68BC0DDED5DBEEB3C /* DiagnosisEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8D95463A75D3CFFC113086 /* DiagnosisEngine.swift */; };
+		FFA49802AC35684B7271D6A4 /* RoomsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C98676424DBD8176EA1AD9EB /* RoomsListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C6B493D8C2367E322EF0D933 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D3E1D9C3FFBDD736471F57EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FB73C18DE8E65A87A382E76F;
+			remoteInfo = RoomEQ;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0D7DC06C64C4052D566C52DF /* RoomTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomTests.swift; sourceTree = "<group>"; };
+		17FAC285F36BF4DA80F3C9F2 /* MeasurementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasurementTests.swift; sourceTree = "<group>"; };
+		246FE478978468B2C747965B /* ComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonView.swift; sourceTree = "<group>"; };
+		2890E23DEE95E360DE4025E2 /* RoomCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomCard.swift; sourceTree = "<group>"; };
+		30BCD8CC3F9A98E81EF018A0 /* MeasureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeasureView.swift; sourceTree = "<group>"; };
+		45EBEADFCC839498D61763F1 /* RoomRecorderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomRecorderTests.swift; sourceTree = "<group>"; };
+		4C8D95463A75D3CFFC113086 /* DiagnosisEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosisEngine.swift; sourceTree = "<group>"; };
+		4F37580DE4861E1065CE03B7 /* RT60CalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RT60CalculatorTests.swift; sourceTree = "<group>"; };
+		542E633955F44A6EA92B0105 /* RT60Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RT60Calculator.swift; sourceTree = "<group>"; };
+		59A1FAF983D6A278F86EC162 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6099DB4E2A96E0B4247B1A0B /* RT60BarChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RT60BarChart.swift; sourceTree = "<group>"; };
+		75F246841727C46AB3020796 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		82ADE01CA0EC88D0E734BAF4 /* SweepGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweepGenerator.swift; sourceTree = "<group>"; };
+		87ADC0BEC29393A25C3F2956 /* DiagnosisEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosisEngineTests.swift; sourceTree = "<group>"; };
+		8B4D951C7E12B896F9A30B2A /* RoomRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomRecorder.swift; sourceTree = "<group>"; };
+		94367ED35A8B24A207A225E5 /* AddRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRoomView.swift; sourceTree = "<group>"; };
+		9781502E7B9898710DFAA7F4 /* Room.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Room.swift; sourceTree = "<group>"; };
+		9F1AB63A5EDB85A77CF1BA0B /* RoomEQApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomEQApp.swift; sourceTree = "<group>"; };
+		B79D4AEF1708FF237C8847BC /* RoomDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomDetailView.swift; sourceTree = "<group>"; };
+		B83AB54E36F55746959C3B4E /* TreatmentDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreatmentDatabase.swift; sourceTree = "<group>"; };
+		B95F47E89DAA02DE03018AA6 /* RoomEQ.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RoomEQ.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BFA7066F67D3D278B6BA9D9B /* treatments.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = treatments.json; sourceTree = "<group>"; };
+		C05D65BB1E6D45DB8E659D60 /* PDFReportGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFReportGenerator.swift; sourceTree = "<group>"; };
+		C44A9D0F038DA5A36554D87A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C4E516E07EDDF4FAAADCFDA5 /* Measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Measurement.swift; sourceTree = "<group>"; };
+		C98676424DBD8176EA1AD9EB /* RoomsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomsListView.swift; sourceTree = "<group>"; };
+		D0DE56F09F1683B9F2748986 /* FFTAnalyzerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FFTAnalyzerTests.swift; sourceTree = "<group>"; };
+		D51C89A025899A1E3E484E0C /* FFTAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FFTAnalyzer.swift; sourceTree = "<group>"; };
+		D8288802B1D2D129BB6B771C /* RoomEQTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RoomEQTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8CD2254A44A8B84DF11F6E7 /* PDFReportGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFReportGeneratorTests.swift; sourceTree = "<group>"; };
+		DA1A389257C25F00C86D9DA6 /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
+		DA6607F84AD3B0E708839108 /* GradeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GradeView.swift; sourceTree = "<group>"; };
+		DFD6B91E5BEF2899E6CDBAF6 /* TreatmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TreatmentView.swift; sourceTree = "<group>"; };
+		EA1EECE14880B466B4E2EE31 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EB235EC64988B2907946A274 /* FrequencyResponseChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequencyResponseChart.swift; sourceTree = "<group>"; };
+		FAF5E4B690B906BB30679D66 /* SweepGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweepGeneratorTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0036907657A334FF50EB48FF /* Report */ = {
+			isa = PBXGroup;
+			children = (
+				C05D65BB1E6D45DB8E659D60 /* PDFReportGenerator.swift */,
+			);
+			path = Report;
+			sourceTree = "<group>";
+		};
+		1EB7DC08C6FCC9714DEAC3C8 = {
+			isa = PBXGroup;
+			children = (
+				CD095A2194E86638351B9A7A /* RoomEQ */,
+				2B7F1DDE6EE161F25C36ED00 /* RoomEQTests */,
+				FAC95BEDCCE1D6F2D9CFE92C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		23AD664673117596095C4EB8 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				EB235EC64988B2907946A274 /* FrequencyResponseChart.swift */,
+				DA6607F84AD3B0E708839108 /* GradeView.swift */,
+				2890E23DEE95E360DE4025E2 /* RoomCard.swift */,
+				6099DB4E2A96E0B4247B1A0B /* RT60BarChart.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		2B7F1DDE6EE161F25C36ED00 /* RoomEQTests */ = {
+			isa = PBXGroup;
+			children = (
+				99E03A1289C13CB357FBE990 /* Analysis */,
+				E22C28A5068768CE996C59D9 /* Audio */,
+				53335F496FE9B9A0A21CF002 /* Models */,
+				77C212285BD57B9156161CB4 /* Report */,
+			);
+			path = RoomEQTests;
+			sourceTree = "<group>";
+		};
+		53335F496FE9B9A0A21CF002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				17FAC285F36BF4DA80F3C9F2 /* MeasurementTests.swift */,
+				0D7DC06C64C4052D566C52DF /* RoomTests.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		77C212285BD57B9156161CB4 /* Report */ = {
+			isa = PBXGroup;
+			children = (
+				D8CD2254A44A8B84DF11F6E7 /* PDFReportGeneratorTests.swift */,
+			);
+			path = Report;
+			sourceTree = "<group>";
+		};
+		77F38D65E9EDCD5AB24F730E /* Analysis */ = {
+			isa = PBXGroup;
+			children = (
+				4C8D95463A75D3CFFC113086 /* DiagnosisEngine.swift */,
+				D51C89A025899A1E3E484E0C /* FFTAnalyzer.swift */,
+				542E633955F44A6EA92B0105 /* RT60Calculator.swift */,
+			);
+			path = Analysis;
+			sourceTree = "<group>";
+		};
+		99E03A1289C13CB357FBE990 /* Analysis */ = {
+			isa = PBXGroup;
+			children = (
+				87ADC0BEC29393A25C3F2956 /* DiagnosisEngineTests.swift */,
+				D0DE56F09F1683B9F2748986 /* FFTAnalyzerTests.swift */,
+				4F37580DE4861E1065CE03B7 /* RT60CalculatorTests.swift */,
+			);
+			path = Analysis;
+			sourceTree = "<group>";
+		};
+		C4C58B06DCB1DC74634A55ED /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C44A9D0F038DA5A36554D87A /* Theme.swift */,
+				BFA7066F67D3D278B6BA9D9B /* treatments.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CD095A2194E86638351B9A7A /* RoomEQ */ = {
+			isa = PBXGroup;
+			children = (
+				75F246841727C46AB3020796 /* Assets.xcassets */,
+				59A1FAF983D6A278F86EC162 /* Info.plist */,
+				9F1AB63A5EDB85A77CF1BA0B /* RoomEQApp.swift */,
+				77F38D65E9EDCD5AB24F730E /* Analysis */,
+				E0350F29EFF66F1BCB2C1DB9 /* Audio */,
+				D9C2B9B92A4E401C5D723920 /* Models */,
+				0036907657A334FF50EB48FF /* Report */,
+				C4C58B06DCB1DC74634A55ED /* Resources */,
+				E1B3B093F6F2C11D451F5B5B /* Treatment */,
+				ED3073AD6DB5C461F4501147 /* Views */,
+			);
+			path = RoomEQ;
+			sourceTree = "<group>";
+		};
+		D9C2B9B92A4E401C5D723920 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C4E516E07EDDF4FAAADCFDA5 /* Measurement.swift */,
+				9781502E7B9898710DFAA7F4 /* Room.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E0350F29EFF66F1BCB2C1DB9 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				8B4D951C7E12B896F9A30B2A /* RoomRecorder.swift */,
+				82ADE01CA0EC88D0E734BAF4 /* SweepGenerator.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		E1B3B093F6F2C11D451F5B5B /* Treatment */ = {
+			isa = PBXGroup;
+			children = (
+				B83AB54E36F55746959C3B4E /* TreatmentDatabase.swift */,
+			);
+			path = Treatment;
+			sourceTree = "<group>";
+		};
+		E22C28A5068768CE996C59D9 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				45EBEADFCC839498D61763F1 /* RoomRecorderTests.swift */,
+				FAF5E4B690B906BB30679D66 /* SweepGeneratorTests.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		ED3073AD6DB5C461F4501147 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				94367ED35A8B24A207A225E5 /* AddRoomView.swift */,
+				246FE478978468B2C747965B /* ComparisonView.swift */,
+				EA1EECE14880B466B4E2EE31 /* ContentView.swift */,
+				30BCD8CC3F9A98E81EF018A0 /* MeasureView.swift */,
+				DA1A389257C25F00C86D9DA6 /* ResultsView.swift */,
+				B79D4AEF1708FF237C8847BC /* RoomDetailView.swift */,
+				C98676424DBD8176EA1AD9EB /* RoomsListView.swift */,
+				DFD6B91E5BEF2899E6CDBAF6 /* TreatmentView.swift */,
+				23AD664673117596095C4EB8 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FAC95BEDCCE1D6F2D9CFE92C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B95F47E89DAA02DE03018AA6 /* RoomEQ.app */,
+				D8288802B1D2D129BB6B771C /* RoomEQTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5DCDA4DA29218698A35CBC44 /* RoomEQTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0B79F3385B68ABDA2AD4B7D9 /* Build configuration list for PBXNativeTarget "RoomEQTests" */;
+			buildPhases = (
+				5E4F5403BD2C7312EC0615ED /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				598724A5C2A7B9921F699854 /* PBXTargetDependency */,
+			);
+			name = RoomEQTests;
+			packageProductDependencies = (
+			);
+			productName = RoomEQTests;
+			productReference = D8288802B1D2D129BB6B771C /* RoomEQTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FB73C18DE8E65A87A382E76F /* RoomEQ */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 844C1A7FD7A3C3CBB9F988E3 /* Build configuration list for PBXNativeTarget "RoomEQ" */;
+			buildPhases = (
+				2A0CFFA6575CC55B211EC734 /* Sources */,
+				094611069B69E83EE366AE68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RoomEQ;
+			packageProductDependencies = (
+			);
+			productName = RoomEQ;
+			productReference = B95F47E89DAA02DE03018AA6 /* RoomEQ.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3E1D9C3FFBDD736471F57EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = F97D2C59D47907FD1210F1D2 /* Build configuration list for PBXProject "RoomEQ" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1EB7DC08C6FCC9714DEAC3C8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FB73C18DE8E65A87A382E76F /* RoomEQ */,
+				5DCDA4DA29218698A35CBC44 /* RoomEQTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		094611069B69E83EE366AE68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8FB8B84D5BA26E7813C91A8A /* Assets.xcassets in Resources */,
+				447E44B85D25951F86BA309A /* treatments.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A0CFFA6575CC55B211EC734 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BB4A040A82EE5976189D633 /* AddRoomView.swift in Sources */,
+				F73AE882E21FB04EB14E78F3 /* ComparisonView.swift in Sources */,
+				2D05E7BDF95F4B594F4058EA /* ContentView.swift in Sources */,
+				FE1B4DD68BC0DDED5DBEEB3C /* DiagnosisEngine.swift in Sources */,
+				B0E35CA5EFD0708E2CD5B790 /* FFTAnalyzer.swift in Sources */,
+				403688337EB635A178D83855 /* FrequencyResponseChart.swift in Sources */,
+				DF82D097D139615FCD8A2828 /* GradeView.swift in Sources */,
+				03FF2C693E8BB69CB14DE4D0 /* MeasureView.swift in Sources */,
+				82BF64D6C24A184454256F0A /* Measurement.swift in Sources */,
+				AFC8285706DFC25F6FBDC5FF /* PDFReportGenerator.swift in Sources */,
+				C7CBC083553B655608F9A73D /* RT60BarChart.swift in Sources */,
+				EB3C84481A5767D4AF6E8EB0 /* RT60Calculator.swift in Sources */,
+				CC4185318E9DDF7F3B24CB27 /* ResultsView.swift in Sources */,
+				001438BF0AA3031245D9C6D5 /* Room.swift in Sources */,
+				DFC0BB893D0E2AB366CC069E /* RoomCard.swift in Sources */,
+				03CE7917E13BDF4A465E2DAB /* RoomDetailView.swift in Sources */,
+				286E896A6A492188586F65B7 /* RoomEQApp.swift in Sources */,
+				3B87C839473A9DE8DE010E0F /* RoomRecorder.swift in Sources */,
+				FFA49802AC35684B7271D6A4 /* RoomsListView.swift in Sources */,
+				2325F3B3DF84619276DE3740 /* SweepGenerator.swift in Sources */,
+				A890142D38233F4CD602EF3E /* Theme.swift in Sources */,
+				F042F2D1DD301303CD6AD56B /* TreatmentDatabase.swift in Sources */,
+				246820C74F20D906C190FE73 /* TreatmentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E4F5403BD2C7312EC0615ED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				559D35F3E7EDBB2A10DCC7E7 /* DiagnosisEngineTests.swift in Sources */,
+				74E7A51A69D60D1016858B80 /* FFTAnalyzerTests.swift in Sources */,
+				30ACB9CE8FD696C7D4E7067A /* MeasurementTests.swift in Sources */,
+				363BB537DE002C40BEE1A999 /* PDFReportGeneratorTests.swift in Sources */,
+				4F7307FADE3A59B62DEFFEBA /* RT60CalculatorTests.swift in Sources */,
+				2331A287EF55850BBF53183F /* RoomRecorderTests.swift in Sources */,
+				8C1E4FF5AFBAA7D8AB11A585 /* RoomTests.swift in Sources */,
+				C8F0682F20C19F898F849F7B /* SweepGeneratorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		598724A5C2A7B9921F699854 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FB73C18DE8E65A87A382E76F /* RoomEQ */;
+			targetProxy = C6B493D8C2367E322EF0D933 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		41EA23D92C4F66FB036513E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.roomeq.RoomEQTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RoomEQ.app/RoomEQ";
+			};
+			name = Release;
+		};
+		54901D9D4F54C66332A59FF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A8DD0A45730EC12B0EA3D177 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RoomEQ/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.roomeq.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CF64A48F8429EB849497E83C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.roomeq.RoomEQTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RoomEQ.app/RoomEQ";
+			};
+			name = Debug;
+		};
+		D938F86693A29CD1FC4789D2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		E5791432A04C266147096180 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = RoomEQ/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.roomeq.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B79F3385B68ABDA2AD4B7D9 /* Build configuration list for PBXNativeTarget "RoomEQTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF64A48F8429EB849497E83C /* Debug */,
+				41EA23D92C4F66FB036513E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		844C1A7FD7A3C3CBB9F988E3 /* Build configuration list for PBXNativeTarget "RoomEQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5791432A04C266147096180 /* Debug */,
+				A8DD0A45730EC12B0EA3D177 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F97D2C59D47907FD1210F1D2 /* Build configuration list for PBXProject "RoomEQ" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D938F86693A29CD1FC4789D2 /* Debug */,
+				54901D9D4F54C66332A59FF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3E1D9C3FFBDD736471F57EA /* Project object */;
+}

@@ -1,0 +1,176 @@
+[
+    {
+        "problemId": "bass_buildup",
+        "name": "Bass Buildup",
+        "description": "Low frequencies below 200Hz are reverberating much longer than they should, making mixes sound muddy.",
+        "location": "Corners of the room, especially tri-corners where walls meet ceiling.",
+        "solutions": [
+            {
+                "description": "Install bass traps in room corners",
+                "material": "Rigid fiberglass panels (OC 703 or Rockwool), minimum 4 inches thick",
+                "placement": "Floor-to-ceiling in at least 2 corners, ideally all 4.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Add thick absorption on the rear wall",
+                "material": "4-inch thick acoustic panels",
+                "placement": "Cover at least 50% of the rear wall behind the listening position.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "theater", "rehearsal", "other"]
+    },
+    {
+        "problemId": "flutter_echo",
+        "name": "Flutter Echo",
+        "description": "Sound bouncing between parallel surfaces creating a rapid repeating echo. Clap and listen for a metallic ringing.",
+        "location": "Between parallel surfaces: side walls, front/back walls, or floor/ceiling.",
+        "solutions": [
+            {
+                "description": "Break up parallel surfaces with absorption or diffusion",
+                "material": "2-inch acoustic panels on one wall, diffuser on the opposite",
+                "placement": "Cover at least 30% of each parallel surface pair.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Angle furniture or bookshelves to break reflections",
+                "material": "Bookshelves with varied-size books, angled furniture",
+                "placement": "Along walls where flutter echo is worst.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "theater", "rehearsal", "other"]
+    },
+    {
+        "problemId": "excessive_reverb",
+        "name": "Excessive Reverb",
+        "description": "The room rings too long across all frequencies. Sounds blur together and speech is unclear.",
+        "location": "The entire room — general over-reflection problem.",
+        "solutions": [
+            {
+                "description": "Add broadband absorption at first reflection points",
+                "material": "2-inch thick acoustic panels (OC 703 or Rockwool)",
+                "placement": "Side walls at mirror points between speakers and listener. Ceiling above listening position.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Add a thick area rug on hard floors",
+                "material": "Dense area rug with thick pad underneath",
+                "placement": "Between speakers and listening position.",
+                "effectiveness": "medium"
+            },
+            {
+                "description": "Add heavy curtains over windows",
+                "material": "Velvet or heavy fabric curtains",
+                "placement": "Windows, glass doors, any large reflective surface.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "theater", "rehearsal", "other"]
+    },
+    {
+        "problemId": "dead_room",
+        "name": "Over-Treated Room",
+        "description": "Too much absorption. Feels claustrophobic, voices sound thin, mixes will have too much reverb elsewhere.",
+        "location": "The entire room — too much absorption material.",
+        "solutions": [
+            {
+                "description": "Replace some absorption with diffusers",
+                "material": "QRD diffuser panels or skyline diffusers",
+                "placement": "Replace absorption on rear wall and ceiling with diffusion. Keep absorption at first reflection points.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Remove excess treatment from non-critical surfaces",
+                "material": "Remove existing panels",
+                "placement": "Keep panels at first reflection points and corners only.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "theater", "rehearsal", "other"]
+    },
+    {
+        "problemId": "high_freq_harshness",
+        "name": "High Frequency Harshness",
+        "description": "Frequencies above 4kHz are too loud relative to midrange. Room sounds bright and fatiguing.",
+        "location": "Hard flat surfaces: glass, whiteboards, bare drywall, hardwood floors.",
+        "solutions": [
+            {
+                "description": "Add thin absorption at first reflection points",
+                "material": "1-inch acoustic foam or thin fabric panels",
+                "placement": "Side walls and ceiling at reflection points. Use the mirror trick to find them.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Cover hard reflective surfaces",
+                "material": "Curtains, fabric, or soft furnishings",
+                "placement": "Any glass or hard flat surface.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "theater", "rehearsal", "other"]
+    },
+    {
+        "problemId": "comb_filtering",
+        "name": "Comb Filtering",
+        "description": "Regular notches in frequency response from short-delay reflections. Tonal coloration that changes as you move.",
+        "location": "Usually from a nearby reflective surface like a desk or close wall.",
+        "solutions": [
+            {
+                "description": "Add absorption between source and nearby surface",
+                "material": "2-inch acoustic panel or absorptive desk pad",
+                "placement": "On the desk surface or closest wall to speakers.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Reposition speakers or listening position",
+                "material": "Repositioning only",
+                "placement": "Move speakers further from walls. Shift listening position 6-12 inches.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "theater", "other"]
+    },
+    {
+        "problemId": "uneven_bass",
+        "name": "Uneven Bass Response",
+        "description": "Some bass notes are louder than others due to room modes (standing waves).",
+        "location": "Room boundaries — pattern depends on room dimensions.",
+        "solutions": [
+            {
+                "description": "Add bass traps in multiple corners",
+                "material": "Rigid fiberglass, 4-6 inches thick",
+                "placement": "All 4 vertical corners plus tri-corners.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Reposition the listening position",
+                "material": "Repositioning only",
+                "placement": "Move to 38% of room length from front wall. Avoid exact center.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "theater", "other"]
+    },
+    {
+        "problemId": "mid_scoop",
+        "name": "Midrange Dip",
+        "description": "The 500Hz-2kHz range is quieter than the rest. Vocal and instrument detail lives here.",
+        "location": "Often from over-absorption in midrange without bass treatment.",
+        "solutions": [
+            {
+                "description": "Replace thin panels with thicker broadband panels",
+                "material": "Replace 1-2 inch panels with 4 inch panels",
+                "placement": "First reflection points — thicker panels absorb more evenly.",
+                "effectiveness": "high"
+            },
+            {
+                "description": "Remove excess thin absorption",
+                "material": "Remove thin foam panels",
+                "placement": "Non-critical positions. Thin panels absorb mids but not bass.",
+                "effectiveness": "medium"
+            }
+        ],
+        "roomTypes": ["studio", "podcast", "other"]
+    }
+]

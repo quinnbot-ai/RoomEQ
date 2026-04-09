@@ -1,0 +1,26 @@
+name: RoomEQ
+options:
+  bundleIdPrefix: com.roomeq
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  SWIFT_VERSION: "6.0"
+targets:
+  RoomEQ:
+    type: application
+    platform: iOS
+    sources:
+      - RoomEQ
+    settings:
+      INFOPLIST_FILE: RoomEQ/Info.plist
+      PRODUCT_BUNDLE_IDENTIFIER: com.roomeq.app
+      GENERATE_INFOPLIST_FILE: false
+  RoomEQTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - RoomEQTests
+    dependencies:
+      - target: RoomEQ
+    settings:
+      GENERATE_INFOPLIST_FILE: true
