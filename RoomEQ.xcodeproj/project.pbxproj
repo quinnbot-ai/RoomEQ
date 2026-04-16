@@ -27,6 +27,7 @@
 		82BF64D6C24A184454256F0A /* Measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E516E07EDDF4FAAADCFDA5 /* Measurement.swift */; };
 		8C1E4FF5AFBAA7D8AB11A585 /* RoomTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7DC06C64C4052D566C52DF /* RoomTests.swift */; };
 		8FB8B84D5BA26E7813C91A8A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 75F246841727C46AB3020796 /* Assets.xcassets */; };
+		PRIV1NFO0001000000000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = PRIV1NFO0002000000000001 /* PrivacyInfo.xcprivacy */; };
 		A890142D38233F4CD602EF3E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44A9D0F038DA5A36554D87A /* Theme.swift */; };
 		AFC8285706DFC25F6FBDC5FF /* PDFReportGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C05D65BB1E6D45DB8E659D60 /* PDFReportGenerator.swift */; };
 		B0E35CA5EFD0708E2CD5B790 /* FFTAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51C89A025899A1E3E484E0C /* FFTAnalyzer.swift */; };
@@ -89,6 +90,7 @@
 		EA1EECE14880B466B4E2EE31 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		EB235EC64988B2907946A274 /* FrequencyResponseChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequencyResponseChart.swift; sourceTree = "<group>"; };
 		FAF5E4B690B906BB30679D66 /* SweepGeneratorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweepGeneratorTests.swift; sourceTree = "<group>"; };
+		PRIV1NFO0002000000000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -182,6 +184,7 @@
 			children = (
 				75F246841727C46AB3020796 /* Assets.xcassets */,
 				59A1FAF983D6A278F86EC162 /* Info.plist */,
+				PRIV1NFO0002000000000001 /* PrivacyInfo.xcprivacy */,
 				9F1AB63A5EDB85A77CF1BA0B /* RoomEQApp.swift */,
 				77F38D65E9EDCD5AB24F730E /* Analysis */,
 				E0350F29EFF66F1BCB2C1DB9 /* Audio */,
@@ -328,6 +331,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				8FB8B84D5BA26E7813C91A8A /* Assets.xcassets in Resources */,
+				PRIV1NFO0001000000000001 /* PrivacyInfo.xcprivacy in Resources */,
 				447E44B85D25951F86BA309A /* treatments.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -9,6 +9,8 @@ struct MeasureView: View {
     @State private var selectedMode = "sweep"
     @State private var results: AnalysisResults?
     @State private var showResults = false
+    @State private var showVolumeWarning = false
+    @State private var showPermissionError = false
 
     var body: some View {
         ZStack {
@@ -46,6 +48,31 @@ struct MeasureView: View {
                 ResultsView(room: room, results: results, recorder: recorder)
             }
         }
+        .alert("Volume Warning", isPresented: $showVolumeWarning) {
+            Button("Continue") {
+                Task {
+                    await recorder.startSweepMeasurement()
+                }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("A test tone will play through your speaker. Lower your volume if wearing headphones.")
+        }
+        .alert("Microphone Access Required", isPresented: $showPermissionError) {
+            Button("Open Settings") {
+                if let url = URL(string: UIApplication.openSettingsURLString) {
+                    UIApplication.shared.open(url)
+                }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text(recorder.permissionError ?? "Microphone access is required.")
+        }
+        .onChange(of: recorder.permissionError) { _, newValue in
+            if newValue != nil {
+                showPermissionError = true
+            }
+        }
     }
 
     private var modeSelection: some View {
@@ -72,10 +99,10 @@ struct MeasureView: View {
             Spacer()
 
             Button {
-                Task {
-                    if selectedMode == "sweep" {
-                        await recorder.startSweepMeasurement()
-                    } else {
+                if selectedMode == "sweep" {
+                    showVolumeWarning = true
+                } else {
+                    Task {
                         await recorder.startImpulseMeasurement()
                     }
                 }

@@ -16,11 +16,37 @@ enum RecorderState: Equatable {
 final class RoomRecorder {
     var state: RecorderState = .idle
     var recordedSamples: [Float] = []
+    var permissionError: String?
 
     private var audioEngine: AVAudioEngine?
     private var playerNode: AVAudioPlayerNode?
     private(set) var sampleRate: Double = 44100
     private var captureBuffer: [Float] = []
+
+    /// Check and request microphone permission. Returns true if granted.
+    private func ensureMicrophonePermission() async -> Bool {
+        let session = AVAudioSession.sharedInstance()
+        switch session.recordPermission {
+        case .granted:
+            return true
+        case .denied:
+            permissionError = "Microphone access is required. Please enable it in Settings."
+            return false
+        case .undetermined:
+            let granted = await withCheckedContinuation { continuation in
+                AVAudioApplication.requestRecordPermission { granted in
+                    continuation.resume(returning: granted)
+                }
+            }
+            if !granted {
+                permissionError = "Microphone access is required. Please enable it in Settings."
+            }
+            return granted
+        @unknown default:
+            permissionError = "Microphone access is required. Please enable it in Settings."
+            return false
+        }
+    }
 
     func generateFilename(mode: String) -> String {
         let formatter = DateFormatter()
@@ -29,6 +55,8 @@ final class RoomRecorder {
     }
 
     func startSweepMeasurement() async {
+        guard await ensureMicrophonePermission() else { return }
+
         do {
             let session = AVAudioSession.sharedInstance()
             try session.setCategory(.playAndRecord, mode: .measurement)
@@ -76,16 +104,24 @@ final class RoomRecorder {
             inputNode.removeTap(onBus: 0)
             player.stop()
             engine.stop()
+            try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
 
             state = .analyzing
             recordedSamples = captureBuffer
             state = .done
         } catch {
+            if let engine = audioEngine {
+                engine.inputNode.removeTap(onBus: 0)
+                engine.stop()
+            }
+            try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
             state = .idle
         }
     }
 
     func startImpulseMeasurement() async {
+        guard await ensureMicrophonePermission() else { return }
+
         do {
             let session = AVAudioSession.sharedInstance()
             try session.setCategory(.record, mode: .measurement)
@@ -137,11 +173,17 @@ final class RoomRecorder {
 
             inputNode.removeTap(onBus: 0)
             engine.stop()
+            try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
 
             state = .analyzing
             recordedSamples = captureBuffer
             state = .done
         } catch {
+            if let engine = audioEngine {
+                engine.inputNode.removeTap(onBus: 0)
+                engine.stop()
+            }
+            try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
             state = .idle
         }
     }
