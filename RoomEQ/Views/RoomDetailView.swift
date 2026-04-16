@@ -1,8 +1,12 @@
 import SwiftUI
+import SwiftData
 
 struct RoomDetailView: View {
+    @Environment(\.modelContext) private var modelContext
     let room: Room
     @State private var showMeasure = false
+    @State private var showDeleteMeasurement = false
+    @State private var measurementToDelete: Measurement?
 
     private var sortedMeasurements: [Measurement] {
         room.measurements.sorted(by: { $0.createdAt > $1.createdAt })
@@ -67,7 +71,16 @@ struct RoomDetailView: View {
                             .foregroundStyle(.white)
 
                         ForEach(sortedMeasurements) { measurement in
-                            MeasurementRow(measurement: measurement)
+                            NavigationLink {
+                                MeasurementDetailView(measurement: measurement, room: room)
+                            } label: {
+                                MeasurementRow(measurement: measurement)
+                            }
+                            .buttonStyle(.plain)
+                        }
+                        .onDelete { offsets in
+                            measurementToDelete = offsets.first.map { sortedMeasurements[$0] }
+                            showDeleteMeasurement = true
                         }
                     }
                 }
@@ -76,7 +89,105 @@ struct RoomDetailView: View {
         }
         .navigationTitle(room.name)
         .toolbarColorScheme(.dark, for: .navigationBar)
+        .alert("Delete Measurement?", isPresented: $showDeleteMeasurement) {
+            Button("Delete", role: .destructive) {
+                if let measurement = measurementToDelete {
+                    modelContext.delete(measurement)
+                }
+                measurementToDelete = nil
+            }
+            Button("Cancel", role: .cancel) {
+                measurementToDelete = nil
+            }
+        } message: {
+            Text("This measurement will be permanently deleted.")
+        }
     }
+}
+
+struct MeasurementDetailView: View {
+    let measurement: Measurement
+    let room: Room
+    @State private var pdfData: Data?
+    @State private var showShareSheet = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 20) {
+                GradeView(grade: measurement.overallGrade, summary: measurement.summaryText)
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("Frequency Response")
+                        .font(.subheadline.bold())
+                        .foregroundStyle(.gray)
+                    FrequencyResponseChart(
+                        frequencies: measurement.frequencyBins,
+                        magnitudes: measurement.frequencyResponse
+                    )
+                }
+
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("RT60 by Octave Band")
+                        .font(.subheadline.bold())
+                        .foregroundStyle(.gray)
+                    RT60BarChart(
+                        bands: measurement.rt60Bands,
+                        frequencies: measurement.rt60Frequencies,
+                        roomType: room.roomType
+                    )
+                }
+
+                if !measurement.problems.isEmpty {
+                    NavigationLink {
+                        TreatmentView(problems: measurement.problems, roomType: room.roomType)
+                    } label: {
+                        Label("What to Fix", systemImage: "wrench.and.screwdriver")
+                            .font(.headline)
+                            .frame(maxWidth: .infinity)
+                            .padding()
+                            .background(Color.orange)
+                            .foregroundStyle(.white)
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                    }
+                }
+
+                // Share PDF report button
+                Button {
+                    let generator = PDFReportGenerator()
+                    let data = generator.generateReport(measurement: measurement, room: room)
+                    pdfData = data
+                    showShareSheet = true
+                } label: {
+                    Label("Export PDF Report", systemImage: "square.and.arrow.up")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
+                        .padding()
+                        .background(Color.blue)
+                        .foregroundStyle(.white)
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                }
+            }
+            .padding()
+        }
+        .background(Color.black)
+        .navigationTitle("Results")
+        .toolbarColorScheme(.dark, for: .navigationBar)
+        .sheet(isPresented: $showShareSheet) {
+            if let pdfData {
+                ShareSheet(items: [pdfData])
+            }
+        }
+    }
+}
+
+struct ShareSheet: UIViewControllerRepresentable {
+    let items: [Any]
+
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: items, applicationActivities: nil)
+    }
+
+    func updateUIViewController(_ uiViewController: UIActivityViewController, context: Context) {}
 }
 
 struct MeasurementRow: View {

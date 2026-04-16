@@ -80,14 +80,17 @@ final class DiagnosisEngine {
         let grade: String
         if problems.isEmpty {
             grade = "A"
-        } else if majorCount == 0 && minorCount <= 2 {
-            grade = "B"
-        } else if majorCount <= 1 || minorCount >= 3 {
-            grade = "C"
+        } else if majorCount >= 3 {
+            grade = "F"
         } else if majorCount >= 2 {
             grade = "D"
+        } else if majorCount == 1 && minorCount >= 3 {
+            grade = "C"
+        } else if majorCount == 1 || minorCount >= 2 {
+            grade = "B"
         } else {
-            grade = "F"
+            // Single minor issue
+            grade = "B"
         }
 
         let summaryText = generateSummary(problems: problems, grade: grade, roomType: roomType)

@@ -9,6 +9,8 @@ struct ResultsView: View {
     let recorder: RoomRecorder
 
     @State private var saved = false
+    @State private var showShareSheet = false
+    @State private var pdfData: Data?
 
     var body: some View {
         ScrollView {
@@ -66,12 +68,43 @@ struct ResultsView: View {
                         .clipShape(RoundedRectangle(cornerRadius: 12))
                 }
                 .disabled(saved)
+
+                // Export PDF report
+                Button {
+                    let measurement = Measurement(
+                        mode: results.mode,
+                        overallGrade: results.diagnosis.grade,
+                        frequencyResponse: results.fftResult.magnitudes,
+                        frequencyBins: results.fftResult.frequencies,
+                        rt60Bands: results.rt60Bands,
+                        rt60Frequencies: results.rt60Frequencies,
+                        problems: results.diagnosis.problems,
+                        summaryText: results.diagnosis.summaryText,
+                        audioFilename: ""
+                    )
+                    let generator = PDFReportGenerator()
+                    pdfData = generator.generateReport(measurement: measurement, room: room)
+                    showShareSheet = true
+                } label: {
+                    Label("Export PDF Report", systemImage: "square.and.arrow.up")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
+                        .padding()
+                        .background(Color.blue)
+                        .foregroundStyle(.white)
+                        .clipShape(RoundedRectangle(cornerRadius: 12))
+                }
             }
             .padding()
         }
         .background(Color.black)
         .navigationTitle("Results")
         .toolbarColorScheme(.dark, for: .navigationBar)
+        .sheet(isPresented: $showShareSheet) {
+            if let pdfData {
+                ShareSheet(items: [pdfData])
+            }
+        }
     }
 
     private func saveMeasurement() {
